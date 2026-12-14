@@ -64,16 +64,6 @@ Responsive portfolio site with dark/light mode, smooth scrolling and theme persi
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📘 [Hands-On ML Exercises](https://github.com/XTejeshX/handson_ml_book)
-Notes and exercises from Aurélien Géron's *Hands-On Machine Learning*, worked through in Jupyter notebooks.
-
-`Python` `Jupyter` `Scikit-learn` `NumPy`
-
-</td>
-</tr>
 </table>
 
 <br/>
